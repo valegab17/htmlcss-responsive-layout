@@ -1,1 +1,15 @@
 /* Soluzione qui */
+
+
+/*******TABLET********/
+
+@media  screen and (max-width: 760px) {
+    img {
+        float: left;
+        padding-right: 15px;
+    }
+    .btn {
+        flex-grow: 1;
+    }
+    
+}
