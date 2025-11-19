@@ -3,7 +3,30 @@
 
 /*******TABLET********/
 
-@media  screen and (max-width: 760px) {
+@media  screen and (min-width: 760px) {
+    main{
+        padding: 10%;
+    }
+    #topbar{
+        display: block;
+    }
+
+    .recipe-origin{
+        display: inline-block;
+    }
+    
+    ul{
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+    }
+    
+    li{
+        width: calc(100% / 3);
+
+    }
+
+
     img {
         float: left;
         padding-right: 15px;
@@ -11,5 +34,14 @@
     .btn {
         flex-grow: 1;
     }
+
+    .ads{
+        display: block;
+    }
+
     
+}
+
+
+@media  screen and (min-width:992px) {
 }
